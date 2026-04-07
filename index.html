@@ -1,0 +1,66 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+
+  <body>
+    <div>
+      <h2 class="how">How's the weather on your end?</h2>
+    </div>
+    <div class="main-bg">
+      <div class="search-bar">
+        <input
+          type="text"
+          placeholder="Input your location"
+          spellcheck="false"
+          id="input-bar"
+        />
+      </div>
+      <div>
+        <input type="submit" value="Submit" class="submit-button" />
+        <!-- <img src="Images/search.png" alt="" class="search-image" /> -->
+      </div>
+    </div>
+    <div class="error">
+      <h5>Your city is Invalid</h5>
+    </div>
+
+    <div class="weather">
+      <div class="main-weather">
+        <img src="images/Rainy.png" alt="" class="weather-img-main" />
+        <div>
+          <h1 class="temp">22 °C</h1>
+          <h2 class="city">New York City</h2>
+        </div>
+      </div>
+
+      <div class="details">
+        <div class="col">
+          <img src="Images/Humidity.png" alt="" class="weather-img" />
+          <div class="sub-text">
+            <p class="humidity">50%</p>
+            <p>Humidity</p>
+          </div>
+        </div>
+
+        <div class="col">
+          <img src="Images/windspeed.png" alt="" class="weather-img" />
+          <div class="sub-text">
+            <p class="windspeed">15km/h</p>
+            <p>Wind Speed</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
