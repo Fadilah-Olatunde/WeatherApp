@@ -12,7 +12,7 @@ console.log(SubmitButton, InputBar);
 async function weather() {
   const response = await fetch(`${apiUrl}${InputBar.value}&appid=${apiKey}`);
   if (response["status"] === 404) {
-    document.querySelector(".error").style.display = "block";
+    errorMessage.style.display = "block";
   } else {
     document.querySelector(".error").style.display = "none";
 
