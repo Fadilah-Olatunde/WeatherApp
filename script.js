@@ -6,6 +6,7 @@ const SubmitButton = document.querySelector(".submit-button");
 const InputBar = document.querySelector(".search-bar input");
 let errorMessage = document.querySelector(".error");
 errorMessage.style.display = "none";
+let TotalWeather = document.querySelector(".weather");
 
 console.log(SubmitButton, InputBar);
 
@@ -13,6 +14,7 @@ async function weather() {
   const response = await fetch(`${apiUrl}${InputBar.value}&appid=${apiKey}`);
   if (response["status"] === 404) {
     errorMessage.style.display = "block";
+    TotalWeather.style.display = "none";
   } else {
     document.querySelector(".error").style.display = "none";
 
